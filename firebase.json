@@ -1,0 +1,27 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "billing-app-4ddfa",
+          "appId": "1:878413363701:android:8049d97c5db6d67ef048bc",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "billing-app-4ddfa",
+          "configurations": {
+            "android": "1:878413363701:android:8049d97c5db6d67ef048bc",
+            "ios": "1:878413363701:ios:6f6c2b8e9de3fe4cf048bc",
+            "windows": "1:878413363701:web:2a2d50e3bb55e181f048bc"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

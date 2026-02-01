@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "878413363701",
+    "project_id": "billing-app-4ddfa",
+    "storage_bucket": "billing-app-4ddfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878413363701:android:8049d97c5db6d67ef048bc",
+        "android_client_info": {
+          "package_name": "com.example.rhino_attendancndance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXMbK0vjPhsSWZBRu1gtSJeTjkV__r33o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878413363701:android:7644f41080cafac0f048bc",
+        "android_client_info": {
+          "package_name": "com.example.rhinomate_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXMbK0vjPhsSWZBRu1gtSJeTjkV__r33o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
